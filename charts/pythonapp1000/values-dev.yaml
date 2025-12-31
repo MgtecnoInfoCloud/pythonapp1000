@@ -1,0 +1,5 @@
+replicaCount: 1
+image:
+  repository: mgsantos89/pythonapp1000
+  pullPolicy: IfNotPresent
+  tag: pythonapp1000-dev-latest
